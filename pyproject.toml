@@ -36,8 +36,10 @@ classifiers = [
 dev = ["pytest>=7.0"]
 
 [project.urls]
+Homepage = "https://github.com/ShantanuAnant/mutualfund"
 Repository = "https://github.com/ShantanuAnant/mutualfund"
 Issues = "https://github.com/ShantanuAnant/mutualfund/issues"
+Changelog = "https://github.com/ShantanuAnant/mutualfund/blob/main/CHANGELOG.md"
 
 [tool.setuptools.packages.find]
 where = ["src"]

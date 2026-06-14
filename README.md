@@ -24,12 +24,11 @@ mf.get_nav(119018)                       # -> 1186.883  (latest NAV; changes dai
 mf.get_amc_profile("ICICI Prudential")   # full AMC profile (sponsor, trustees, ...)
 ```
 
-## Why
-
 AMFI publishes a single plain-text file, [`NAVAll.txt`](https://portal.amfiindia.com/spages/NAVAll.txt),
-with the latest NAV of every mutual-fund scheme in India (~14,000 rows). It's
-free and public, but it's a quirky semicolon-delimited dump where fund houses
-and categories appear as bare header lines between the data rows. `mutualfund`
+with the latest NAV of every mutual-fund scheme in India (~14,000 rows), plus a
+master profile for each fund house on its member pages. These are free and
+public, but they're quirky — a semicolon-delimited dump with fund houses and
+categories as bare header lines, and server-rendered profile pages. `mutualfund`
 parses all of that for you and hands back clean, typed Python objects.
 
 ## Install
@@ -176,15 +175,11 @@ anything behind a login.
   makes no guarantee of accuracy or availability.
 - **Not investment advice.** This is a data-access tool, nothing more.
 
-## Development
+## Links
 
-```bash
-pip install -e ".[dev]"
-pytest
-```
-
-Tests run fully offline against a small bundled fixture — no network needed.
+- **Source & issues:** [github.com/ShantanuAnant/mutualfund](https://github.com/ShantanuAnant/mutualfund)
+- **Changelog:** [CHANGELOG.md](https://github.com/ShantanuAnant/mutualfund/blob/main/CHANGELOG.md)
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](https://github.com/ShantanuAnant/mutualfund/blob/main/LICENSE).
